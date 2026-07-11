@@ -1,0 +1,317 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+  
+body{
+    background:#f4f7fc;
+    padding:30px;
+}
+
+.container{
+    position:relative;
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+
+.logo-background {
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:500px;
+    height:500px;
+    transform:translate(-50%, -50%);
+    background:url('images/book1.jpg') center/contain no-repeat;
+    opacity:0.08;
+    pointer-events:none;
+    z-index:0;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#2c3e50;
+    position:relative;
+    z-index:1;
+}
+
+.form-section,
+.search-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+input,
+select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    flex:1;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    background:#3498db;
+    color:white;
+}
+
+button:hover{
+    background:#2980b9;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th,
+table td{
+    padding:12px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+table th{
+    background:#3498db;
+    color:white;
+}
+
+.available{
+    color:green;
+    font-weight:bold;
+}
+
+.borrowed{
+    color:red;
+    font-weight:bold;
+}
+
+.borrow-btn{
+    background:#27ae60;
+}
+
+.return-btn{
+    background:#f39c12;
+}
+
+.delete-btn{
+    background:#e74c3c;
+}
+
+/* Gallery Section Styling */
+.gallery-section {
+    margin-top: 40px;
+    padding: 25px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+.gallery-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+.gallery-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card p {
+    padding: 15px;
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 16px;
+    margin: 0;
+}
+
+.registration-section,
+.admission-section,
+.issue-section {
+    margin-top: 40px;
+    padding: 25px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+.registration-section h2,
+.admission-section h2,
+.issue-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.registration-grid,
+.admission-grid,
+.issue-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    align-items: end;
+    margin-bottom: 20px;
+}
+
+.students-table,
+.issue-card,
+.registration-grid {
+    width: 100%;
+}
+
+.students-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.students-table th,
+.students-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.students-table th {
+    background: #3498db;
+    color: white;
+}
+
+.issue-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.issue-card h3 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.issue-card select,
+.admission-grid input,
+.registration-grid input {
+    width: 100%;
+}
+
+.issue-card button,
+.admission-grid button,
+.registration-grid button {
+    width: 100%;
+}
+
+.page-footer {
+    margin-top: 40px;
+    background: #2c3e50;
+    color: #f4f7fc;
+    padding: 30px 25px;
+    text-align: center;
+}
+
+.login-footer {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.login-footer h2 {
+    margin-bottom: 20px;
+    color: #ecf0f1;
+}
+
+.login-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    align-items: center;
+    justify-items: center;
+}
+
+.login-grid input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.1);
+    color: #f4f7fc;
+}
+
+.login-grid input::placeholder {
+    color: rgba(244,247,252,0.7);
+}
+
+.login-grid button {
+    width: 100%;
+    padding: 12px 15px;
+    background: #3498db;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.login-grid button:hover {
+    background: #2980b9;
+}
+
+.footer-note {
+    margin-top: 20px;
+    color: rgba(244,247,252,0.8);
+    font-size: 0.95rem;
+}
+
+.footer-contact {
+    margin-top: 18px;
+    color: #ecf0f1;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer-contact a {
+    color: #81cfe0;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    text-decoration: underline;
+}
+
+.issue-card button {
+    margin-top: 10px;
+}
